@@ -3,7 +3,7 @@ node = "lts"
 # Lint tools run by the shared lint workflow (DevSecNinja/.github
 # .github/workflows/lint.yml), pinned and Renovate-managed (mise manager).
 # The workflow installs them from this config.
-dprint = "0.66.1"
+dprint = "0.66.3"
 yamlfmt = "0.21.0"
 actionlint = "1.7.12"
 gitleaks = "8.30.1"
